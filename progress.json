@@ -3,6 +3,10 @@
     {
       "date": "2024-11-01T10:50:00",
       "message": "chore: initialize project repository with README and .gitignore"
+    },
+    {
+      "date": "2024-11-01T10:50:00",
+      "message": "chore: set up monorepo structure with frontend and backend directories"
     }
   ],
   "last_commit_date": "2024-11-01T10:50:00"
