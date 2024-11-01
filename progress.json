@@ -91,6 +91,10 @@
     {
       "date": "2024-11-01T10:50:00",
       "message": "chore: set up Tailwind CSS with custom design tokens"
+    },
+    {
+      "date": "2024-11-01T10:50:00",
+      "message": "chore: add React Router for client-side routing"
     }
   ],
   "last_commit_date": "2024-11-01T10:50:00"
