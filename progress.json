@@ -15,6 +15,10 @@
     {
       "date": "2024-11-01T10:50:00",
       "message": "chore: configure ESLint and Prettier for consistent code formatting"
+    },
+    {
+      "date": "2024-11-01T10:50:00",
+      "message": "chore: add .editorconfig for cross-editor consistency"
     }
   ],
   "last_commit_date": "2024-11-01T10:50:00"
