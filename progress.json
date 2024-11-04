@@ -139,6 +139,10 @@
     {
       "date": "2024-11-04T13:31:00",
       "message": "chore: set up Framer Motion for animations"
+    },
+    {
+      "date": "2024-11-04T13:31:00",
+      "message": "chore: configure PWA plugin and service worker"
     }
   ],
   "last_commit_date": "2024-11-04T13:31:00"
