@@ -163,6 +163,10 @@
     {
       "date": "2024-11-04T13:31:00",
       "message": "chore: initialize Express.js server with TypeScript"
+    },
+    {
+      "date": "2024-11-04T13:31:00",
+      "message": "chore: configure ts-node-dev for hot reloading in development"
     }
   ],
   "last_commit_date": "2024-11-04T13:31:00"
