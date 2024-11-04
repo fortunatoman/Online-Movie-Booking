@@ -127,6 +127,10 @@
     {
       "date": "2024-11-04T13:31:00",
       "message": "chore: add i18next for internationalization support"
+    },
+    {
+      "date": "2024-11-04T13:31:00",
+      "message": "chore: configure React Hook Form for form management"
     }
   ],
   "last_commit_date": "2024-11-04T13:31:00"
