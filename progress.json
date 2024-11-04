@@ -131,6 +131,10 @@
     {
       "date": "2024-11-04T13:31:00",
       "message": "chore: configure React Hook Form for form management"
+    },
+    {
+      "date": "2024-11-04T13:31:00",
+      "message": "chore: add Zod for client-side schema validation"
     }
   ],
   "last_commit_date": "2024-11-04T13:31:00"
