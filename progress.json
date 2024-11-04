@@ -179,6 +179,10 @@
     {
       "date": "2024-11-04T13:31:00",
       "message": "chore: add express-rate-limit for API rate limiting"
+    },
+    {
+      "date": "2024-11-04T13:31:00",
+      "message": "chore: configure Morgan for HTTP request logging"
     }
   ],
   "last_commit_date": "2024-11-04T13:31:00"
