@@ -171,6 +171,10 @@
     {
       "date": "2024-11-04T13:31:00",
       "message": "chore: add Helmet.js for security headers"
+    },
+    {
+      "date": "2024-11-04T13:31:00",
+      "message": "chore: configure CORS with allowed origins"
     }
   ],
   "last_commit_date": "2024-11-04T13:31:00"
