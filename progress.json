@@ -187,6 +187,10 @@
     {
       "date": "2024-11-04T13:31:00",
       "message": "chore: add Winston logger with log levels and transports"
+    },
+    {
+      "date": "2024-11-04T13:31:00",
+      "message": "chore: set up Prisma ORM and connect to PostgreSQL"
     }
   ],
   "last_commit_date": "2024-11-04T13:31:00"
