@@ -239,6 +239,10 @@
     {
       "date": "2024-11-06T11:55:00",
       "message": "chore: integrate Sentry for backend error tracking"
+    },
+    {
+      "date": "2024-11-06T11:55:00",
+      "message": "chore: initialize FastAPI application with uvicorn"
     }
   ],
   "last_commit_date": "2024-11-06T11:55:00"
