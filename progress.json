@@ -235,6 +235,10 @@
     {
       "date": "2024-11-06T11:55:00",
       "message": "chore: add compression middleware for response optimization"
+    },
+    {
+      "date": "2024-11-06T11:55:00",
+      "message": "chore: integrate Sentry for backend error tracking"
     }
   ],
   "last_commit_date": "2024-11-06T11:55:00"
