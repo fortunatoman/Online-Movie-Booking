@@ -215,6 +215,10 @@
     {
       "date": "2024-11-06T11:55:00",
       "message": "chore: add Swagger/OpenAPI documentation setup"
+    },
+    {
+      "date": "2024-11-06T11:55:00",
+      "message": "chore: configure Jest for unit and integration testing"
     }
   ],
   "last_commit_date": "2024-11-06T11:55:00"
