@@ -203,6 +203,10 @@
     {
       "date": "2024-11-06T11:55:00",
       "message": "chore: add bcrypt for password hashing"
+    },
+    {
+      "date": "2024-11-06T11:55:00",
+      "message": "chore: set up Redis client for caching"
     }
   ],
   "last_commit_date": "2024-11-06T11:55:00"
