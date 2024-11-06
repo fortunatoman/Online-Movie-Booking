@@ -247,6 +247,10 @@
     {
       "date": "2024-11-06T11:55:00",
       "message": "chore: add Pydantic models for request/response schemas"
+    },
+    {
+      "date": "2024-11-06T11:55:00",
+      "message": "chore: configure SQLAlchemy ORM with async support"
     }
   ],
   "last_commit_date": "2024-11-06T11:55:00"
