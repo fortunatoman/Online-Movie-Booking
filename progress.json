@@ -307,6 +307,10 @@
     {
       "date": "2024-11-07T15:52:00",
       "message": "feat: add users table with authentication fields"
+    },
+    {
+      "date": "2024-11-07T15:52:00",
+      "message": "feat: create roles and permissions tables"
     }
   ],
   "last_commit_date": "2024-11-07T15:52:00"
