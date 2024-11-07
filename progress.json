@@ -287,6 +287,10 @@
     {
       "date": "2024-11-07T15:52:00",
       "message": "chore: configure mypy for static type checking"
+    },
+    {
+      "date": "2024-11-07T15:52:00",
+      "message": "chore: add loguru for structured logging"
     }
   ],
   "last_commit_date": "2024-11-07T15:52:00"
