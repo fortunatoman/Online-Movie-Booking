@@ -275,6 +275,10 @@
     {
       "date": "2024-11-07T15:52:00",
       "message": "chore: add pytest and pytest-asyncio for testing"
+    },
+    {
+      "date": "2024-11-07T15:52:00",
+      "message": "chore: configure Poetry for dependency management"
     }
   ],
   "last_commit_date": "2024-11-07T15:52:00"
