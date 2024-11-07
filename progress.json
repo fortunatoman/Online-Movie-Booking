@@ -347,6 +347,10 @@
     {
       "date": "2024-11-07T15:52:00",
       "message": "feat: add notifications table with read/unread status"
+    },
+    {
+      "date": "2024-11-07T15:52:00",
+      "message": "feat: create audit_logs table for change tracking"
     }
   ],
   "last_commit_date": "2024-11-07T15:52:00"
