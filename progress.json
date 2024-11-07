@@ -311,6 +311,10 @@
     {
       "date": "2024-11-07T15:52:00",
       "message": "feat: create roles and permissions tables"
+    },
+    {
+      "date": "2024-11-07T15:52:00",
+      "message": "feat: add user_roles junction table"
     }
   ],
   "last_commit_date": "2024-11-07T15:52:00"
