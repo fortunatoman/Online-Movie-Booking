@@ -331,6 +331,10 @@
     {
       "date": "2024-11-07T15:52:00",
       "message": "feat: add order_items table with foreign key constraints"
+    },
+    {
+      "date": "2024-11-07T15:52:00",
+      "message": "feat: create payments table with transaction tracking"
     }
   ],
   "last_commit_date": "2024-11-07T15:52:00"
