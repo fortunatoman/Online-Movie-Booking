@@ -299,6 +299,10 @@
     {
       "date": "2024-11-07T15:52:00",
       "message": "chore: add slowapi for FastAPI rate limiting"
+    },
+    {
+      "date": "2024-11-07T15:52:00",
+      "message": "chore: create initial PostgreSQL schema design"
     }
   ],
   "last_commit_date": "2024-11-07T15:52:00"
