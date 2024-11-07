@@ -323,6 +323,10 @@
     {
       "date": "2024-11-07T15:52:00",
       "message": "feat: add categories table with self-referential hierarchy"
+    },
+    {
+      "date": "2024-11-07T15:52:00",
+      "message": "feat: create orders table with status enum"
     }
   ],
   "last_commit_date": "2024-11-07T15:52:00"

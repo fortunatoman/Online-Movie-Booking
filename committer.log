@@ -329,3 +329,7 @@
 2026-02-23 03:54:32,639 - INFO - [OK] Commit created: feat: create products table with full-text search index
 2026-02-23 03:54:34,644 - INFO - Pushed to GitHub: master
 2026-02-23 03:54:35,646 - INFO - Modified 3 files
+2026-02-23 03:54:36,280 - INFO - Created commit: feat: add categories table with self-referential h...
+2026-02-23 03:54:36,282 - INFO - [OK] Commit created: feat: add categories table with self-referential hierarchy
+2026-02-23 03:54:38,416 - INFO - Pushed to GitHub: master
+2026-02-23 03:54:39,418 - INFO - Modified 3 files
