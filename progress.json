@@ -363,6 +363,10 @@
     {
       "date": "2024-11-07T15:52:00",
       "message": "feat: add tags table with many-to-many product relation"
+    },
+    {
+      "date": "2024-11-07T15:52:00",
+      "message": "feat: create coupons table with usage tracking"
     }
   ],
   "last_commit_date": "2024-11-07T15:52:00"

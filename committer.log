@@ -369,3 +369,7 @@
 2026-02-23 03:55:08,175 - INFO - [OK] Commit created: feat: create media table for file metadata storage
 2026-02-23 03:55:10,244 - INFO - Pushed to GitHub: master
 2026-02-23 03:55:11,247 - INFO - Modified 3 files
+2026-02-23 03:55:12,182 - INFO - Created commit: feat: add tags table with many-to-many product rel...
+2026-02-23 03:55:12,183 - INFO - [OK] Commit created: feat: add tags table with many-to-many product relation
+2026-02-23 03:55:14,277 - INFO - Pushed to GitHub: master
+2026-02-23 03:55:15,280 - INFO - Modified 3 files
