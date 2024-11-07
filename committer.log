@@ -349,3 +349,7 @@
 2026-02-23 03:54:49,746 - INFO - [OK] Commit created: feat: add addresses table linked to users
 2026-02-23 03:54:51,777 - INFO - Pushed to GitHub: master
 2026-02-23 03:54:52,780 - INFO - Modified 3 files
+2026-02-23 03:54:53,126 - INFO - Created commit: feat: create reviews table with rating constraints...
+2026-02-23 03:54:53,127 - INFO - [OK] Commit created: feat: create reviews table with rating constraints
+2026-02-23 03:54:55,366 - INFO - Pushed to GitHub: master
+2026-02-23 03:54:56,368 - INFO - Modified 3 files
