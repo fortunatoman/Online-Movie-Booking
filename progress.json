@@ -267,6 +267,10 @@
     {
       "date": "2024-11-07T15:52:00",
       "message": "chore: add HTTPX for async HTTP client calls"
+    },
+    {
+      "date": "2024-11-07T15:52:00",
+      "message": "chore: set up Celery with Redis broker for task queue"
     }
   ],
   "last_commit_date": "2024-11-07T15:52:00"
