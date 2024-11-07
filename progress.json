@@ -335,6 +335,10 @@
     {
       "date": "2024-11-07T15:52:00",
       "message": "feat: create payments table with transaction tracking"
+    },
+    {
+      "date": "2024-11-07T15:52:00",
+      "message": "feat: add addresses table linked to users"
     }
   ],
   "last_commit_date": "2024-11-07T15:52:00"
