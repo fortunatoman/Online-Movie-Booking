@@ -315,6 +315,10 @@
     {
       "date": "2024-11-07T15:52:00",
       "message": "feat: add user_roles junction table"
+    },
+    {
+      "date": "2024-11-07T15:52:00",
+      "message": "feat: create products table with full-text search index"
     }
   ],
   "last_commit_date": "2024-11-07T15:52:00"
