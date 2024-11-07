@@ -339,6 +339,10 @@
     {
       "date": "2024-11-07T15:52:00",
       "message": "feat: add addresses table linked to users"
+    },
+    {
+      "date": "2024-11-07T15:52:00",
+      "message": "feat: create reviews table with rating constraints"
     }
   ],
   "last_commit_date": "2024-11-07T15:52:00"
