@@ -407,6 +407,10 @@
     {
       "date": "2024-11-10T16:00:00",
       "message": "feat: create database views for order summaries"
+    },
+    {
+      "date": "2024-11-10T16:00:00",
+      "message": "perf: add partial index for active users"
     }
   ],
   "last_commit_date": "2024-11-10T16:00:00"
