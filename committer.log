@@ -397,3 +397,7 @@
 2026-02-23 03:55:37,372 - INFO - [OK] Commit created: perf: add composite index on orders (user_id, created_at)
 2026-02-23 03:55:39,421 - INFO - Pushed to GitHub: master
 2026-02-23 03:55:40,424 - INFO - Modified 3 files
+2026-02-23 03:55:41,921 - INFO - Created commit: feat: implement soft delete with deleted_at timest...
+2026-02-23 03:55:41,923 - INFO - [OK] Commit created: feat: implement soft delete with deleted_at timestamp columns
+2026-02-23 03:55:43,951 - INFO - Pushed to GitHub: master
+2026-02-23 03:55:44,953 - INFO - Modified 3 files
