@@ -373,3 +373,7 @@
 2026-02-23 03:55:12,183 - INFO - [OK] Commit created: feat: add tags table with many-to-many product relation
 2026-02-23 03:55:14,277 - INFO - Pushed to GitHub: master
 2026-02-23 03:55:15,280 - INFO - Modified 3 files
+2026-02-23 03:55:16,336 - INFO - Created commit: feat: create coupons table with usage tracking...
+2026-02-23 03:55:16,337 - INFO - [OK] Commit created: feat: create coupons table with usage tracking
+2026-02-23 03:55:18,352 - INFO - Pushed to GitHub: master
+2026-02-23 03:55:19,354 - INFO - Modified 3 files
