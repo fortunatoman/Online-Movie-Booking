@@ -409,3 +409,7 @@
 2026-02-23 03:55:49,211 - INFO - [OK] Commit created: feat: seed initial admin user and default roles
 2026-02-23 03:55:51,316 - INFO - Pushed to GitHub: master
 2026-02-23 03:55:52,319 - INFO - Modified 3 files
+2026-02-23 03:55:52,860 - INFO - Created commit: feat: add sample product and category seed data...
+2026-02-23 03:55:52,861 - INFO - [OK] Commit created: feat: add sample product and category seed data
+2026-02-23 03:55:55,166 - INFO - Pushed to GitHub: master
+2026-02-23 03:55:56,168 - INFO - Modified 3 files
