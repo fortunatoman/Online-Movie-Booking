@@ -475,6 +475,10 @@
     {
       "date": "2024-11-12T09:26:00",
       "message": "feat: add account lockout after failed login attempts"
+    },
+    {
+      "date": "2024-11-12T09:26:00",
+      "message": "feat: implement session management with device tracking"
     }
   ],
   "last_commit_date": "2024-11-12T09:26:00"
