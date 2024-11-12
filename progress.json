@@ -451,6 +451,10 @@
     {
       "date": "2024-11-12T09:26:00",
       "message": "feat: add GitHub OAuth provider"
+    },
+    {
+      "date": "2024-11-12T09:26:00",
+      "message": "feat: implement two-factor authentication (TOTP)"
     }
   ],
   "last_commit_date": "2024-11-12T09:26:00"
