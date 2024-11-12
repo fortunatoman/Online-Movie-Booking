@@ -459,6 +459,10 @@
     {
       "date": "2024-11-12T09:26:00",
       "message": "feat: add QR code generation for 2FA setup"
+    },
+    {
+      "date": "2024-11-12T09:26:00",
+      "message": "feat: implement backup codes for 2FA recovery"
     }
   ],
   "last_commit_date": "2024-11-12T09:26:00"
