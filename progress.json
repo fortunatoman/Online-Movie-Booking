@@ -527,6 +527,10 @@
     {
       "date": "2024-11-12T09:26:00",
       "message": "feat(users): add update profile endpoint with validation"
+    },
+    {
+      "date": "2024-11-12T09:26:00",
+      "message": "feat(users): implement avatar upload and processing"
     }
   ],
   "last_commit_date": "2024-11-12T09:26:00"
