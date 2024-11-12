@@ -431,6 +431,10 @@
     {
       "date": "2024-11-12T09:26:00",
       "message": "feat: implement token refresh endpoint"
+    },
+    {
+      "date": "2024-11-12T09:26:00",
+      "message": "feat: add logout and token revocation"
     }
   ],
   "last_commit_date": "2024-11-12T09:26:00"
