@@ -531,6 +531,10 @@
     {
       "date": "2024-11-12T09:26:00",
       "message": "feat(users): implement avatar upload and processing"
+    },
+    {
+      "date": "2024-11-12T09:26:00",
+      "message": "feat(users): add delete account with data cleanup"
     }
   ],
   "last_commit_date": "2024-11-12T09:26:00"
