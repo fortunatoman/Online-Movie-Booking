@@ -495,6 +495,10 @@
     {
       "date": "2024-11-12T09:26:00",
       "message": "feat: implement refresh token rotation"
+    },
+    {
+      "date": "2024-11-12T09:26:00",
+      "message": "test: add unit tests for authentication service"
     }
   ],
   "last_commit_date": "2024-11-12T09:26:00"
