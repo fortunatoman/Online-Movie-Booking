@@ -483,6 +483,10 @@
     {
       "date": "2024-11-12T09:26:00",
       "message": "feat: add email change with verification workflow"
+    },
+    {
+      "date": "2024-11-12T09:26:00",
+      "message": "feat: implement password strength validation"
     }
   ],
   "last_commit_date": "2024-11-12T09:26:00"
