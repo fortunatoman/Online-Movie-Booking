@@ -443,6 +443,10 @@
     {
       "date": "2024-11-12T09:26:00",
       "message": "feat: add password reset functionality"
+    },
+    {
+      "date": "2024-11-12T09:26:00",
+      "message": "feat: implement OAuth2 Google sign-in"
     }
   ],
   "last_commit_date": "2024-11-12T09:26:00"
