@@ -539,6 +539,10 @@
     {
       "date": "2024-11-12T09:26:00",
       "message": "feat(users): implement admin list users with pagination and filters"
+    },
+    {
+      "date": "2024-11-12T09:26:00",
+      "message": "feat(users): add admin get user by ID endpoint"
     }
   ],
   "last_commit_date": "2024-11-12T09:26:00"
