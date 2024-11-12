@@ -519,6 +519,10 @@
     {
       "date": "2024-11-12T09:26:00",
       "message": "feat(frontend/auth): add auth context and useAuth hook"
+    },
+    {
+      "date": "2024-11-12T09:26:00",
+      "message": "feat(users): implement get user profile endpoint"
     }
   ],
   "last_commit_date": "2024-11-12T09:26:00"
