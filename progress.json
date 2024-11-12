@@ -447,6 +447,10 @@
     {
       "date": "2024-11-12T09:26:00",
       "message": "feat: implement OAuth2 Google sign-in"
+    },
+    {
+      "date": "2024-11-12T09:26:00",
+      "message": "feat: add GitHub OAuth provider"
     }
   ],
   "last_commit_date": "2024-11-12T09:26:00"
