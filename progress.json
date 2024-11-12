@@ -439,6 +439,10 @@
     {
       "date": "2024-11-12T09:26:00",
       "message": "feat: implement forgot password with email link"
+    },
+    {
+      "date": "2024-11-12T09:26:00",
+      "message": "feat: add password reset functionality"
     }
   ],
   "last_commit_date": "2024-11-12T09:26:00"
