@@ -503,6 +503,10 @@
     {
       "date": "2024-11-12T09:26:00",
       "message": "test: add integration tests for auth endpoints"
+    },
+    {
+      "date": "2024-11-12T09:26:00",
+      "message": "feat(frontend/auth): build login page with form validation"
     }
   ],
   "last_commit_date": "2024-11-12T09:26:00"
