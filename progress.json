@@ -487,6 +487,10 @@
     {
       "date": "2024-11-12T09:26:00",
       "message": "feat: implement password strength validation"
+    },
+    {
+      "date": "2024-11-12T09:26:00",
+      "message": "feat: add magic link (passwordless) login"
     }
   ],
   "last_commit_date": "2024-11-12T09:26:00"
