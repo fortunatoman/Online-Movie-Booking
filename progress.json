@@ -467,6 +467,10 @@
     {
       "date": "2024-11-12T09:26:00",
       "message": "feat: add role-based access control middleware"
+    },
+    {
+      "date": "2024-11-12T09:26:00",
+      "message": "feat: implement permission-based authorization guards"
     }
   ],
   "last_commit_date": "2024-11-12T09:26:00"
