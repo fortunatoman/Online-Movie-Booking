@@ -607,6 +607,10 @@
     {
       "date": "2024-11-13T10:35:00",
       "message": "feat: implement product image reordering"
+    },
+    {
+      "date": "2024-11-13T10:35:00",
+      "message": "feat: add product variants (size, color, etc.)"
     }
   ],
   "last_commit_date": "2024-11-13T10:35:00"
