@@ -563,6 +563,10 @@
     {
       "date": "2024-11-13T10:35:00",
       "message": "feat(frontend/users): create admin user management table"
+    },
+    {
+      "date": "2024-11-13T10:35:00",
+      "message": "feat(frontend/users): add user detail modal in admin panel"
     }
   ],
   "last_commit_date": "2024-11-13T10:35:00"
