@@ -579,6 +579,10 @@
     {
       "date": "2024-11-13T10:35:00",
       "message": "test(users): add tests for user CRUD operations"
+    },
+    {
+      "date": "2024-11-13T10:35:00",
+      "message": "feat: implement create product endpoint"
     }
   ],
   "last_commit_date": "2024-11-13T10:35:00"
