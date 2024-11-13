@@ -543,6 +543,10 @@
     {
       "date": "2024-11-12T09:26:00",
       "message": "feat(users): add admin get user by ID endpoint"
+    },
+    {
+      "date": "2024-11-12T09:26:00",
+      "message": "feat(users): implement admin update user roles"
     }
   ],
   "last_commit_date": "2024-11-12T09:26:00"
