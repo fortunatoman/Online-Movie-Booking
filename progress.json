@@ -587,6 +587,10 @@
     {
       "date": "2024-11-13T10:35:00",
       "message": "feat: add list products with pagination, sorting, filtering"
+    },
+    {
+      "date": "2024-11-13T10:35:00",
+      "message": "feat: implement get product by ID or slug"
     }
   ],
   "last_commit_date": "2024-11-13T10:35:00"
