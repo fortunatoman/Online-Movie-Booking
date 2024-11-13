@@ -603,6 +603,10 @@
     {
       "date": "2024-11-13T10:35:00",
       "message": "feat: add product image upload (multiple images)"
+    },
+    {
+      "date": "2024-11-13T10:35:00",
+      "message": "feat: implement product image reordering"
     }
   ],
   "last_commit_date": "2024-11-13T10:35:00"
