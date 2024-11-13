@@ -547,7 +547,11 @@
     {
       "date": "2024-11-12T09:26:00",
       "message": "feat(users): implement admin update user roles"
+    },
+    {
+      "date": "2024-11-13T10:35:00",
+      "message": "feat(users): add admin ban/unban user functionality"
     }
   ],
-  "last_commit_date": "2024-11-12T09:26:00"
+  "last_commit_date": "2024-11-13T10:35:00"
 }
