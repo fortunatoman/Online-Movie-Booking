@@ -555,6 +555,10 @@
     {
       "date": "2024-11-13T10:35:00",
       "message": "feat(frontend/users): build user profile page"
+    },
+    {
+      "date": "2024-11-13T10:35:00",
+      "message": "feat(frontend/users): add profile edit form with avatar upload"
     }
   ],
   "last_commit_date": "2024-11-13T10:35:00"
