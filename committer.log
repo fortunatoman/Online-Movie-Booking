@@ -617,3 +617,7 @@
 2026-02-23 03:59:30,495 - INFO - [OK] Commit created: feat: implement product image reordering
 2026-02-23 03:59:32,911 - INFO - Pushed to GitHub: master
 2026-02-23 03:59:33,913 - INFO - Modified 3 files
+2026-02-23 03:59:35,102 - INFO - Created commit: feat: add product variants (size, color, etc.)...
+2026-02-23 03:59:35,104 - INFO - [OK] Commit created: feat: add product variants (size, color, etc.)
+2026-02-23 03:59:37,237 - INFO - Pushed to GitHub: master
+2026-02-23 03:59:38,239 - INFO - Modified 3 files
