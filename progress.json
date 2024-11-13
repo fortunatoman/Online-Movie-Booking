@@ -583,6 +583,10 @@
     {
       "date": "2024-11-13T10:35:00",
       "message": "feat: implement create product endpoint"
+    },
+    {
+      "date": "2024-11-13T10:35:00",
+      "message": "feat: add list products with pagination, sorting, filtering"
     }
   ],
   "last_commit_date": "2024-11-13T10:35:00"
