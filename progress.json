@@ -575,6 +575,10 @@
     {
       "date": "2024-11-13T10:35:00",
       "message": "feat(users): add account preferences endpoint"
+    },
+    {
+      "date": "2024-11-13T10:35:00",
+      "message": "test(users): add tests for user CRUD operations"
     }
   ],
   "last_commit_date": "2024-11-13T10:35:00"
