@@ -591,6 +591,10 @@
     {
       "date": "2024-11-13T10:35:00",
       "message": "feat: implement get product by ID or slug"
+    },
+    {
+      "date": "2024-11-13T10:35:00",
+      "message": "feat: add update product endpoint"
     }
   ],
   "last_commit_date": "2024-11-13T10:35:00"
