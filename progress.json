@@ -699,6 +699,10 @@
     {
       "date": "2024-11-14T14:46:00",
       "message": "feat(frontend/categories): build category navigation menu"
+    },
+    {
+      "date": "2024-11-14T14:46:00",
+      "message": "feat(frontend/categories): add category page with product listing"
     }
   ],
   "last_commit_date": "2024-11-14T14:46:00"
