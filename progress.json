@@ -643,6 +643,10 @@
     {
       "date": "2024-11-14T14:46:00",
       "message": "feat(frontend/products): build product listing page with grid/list view"
+    },
+    {
+      "date": "2024-11-14T14:46:00",
+      "message": "feat(frontend/products): create product detail page"
     }
   ],
   "last_commit_date": "2024-11-14T14:46:00"
