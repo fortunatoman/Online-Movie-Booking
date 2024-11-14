@@ -663,6 +663,10 @@
     {
       "date": "2024-11-14T14:46:00",
       "message": "feat(frontend/products): create filter sidebar component"
+    },
+    {
+      "date": "2024-11-14T14:46:00",
+      "message": "feat(frontend/products): add sort dropdown for product listing"
     }
   ],
   "last_commit_date": "2024-11-14T14:46:00"
