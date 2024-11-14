@@ -671,6 +671,10 @@
     {
       "date": "2024-11-14T14:46:00",
       "message": "feat(frontend/products): implement infinite scroll for product list"
+    },
+    {
+      "date": "2024-11-14T14:46:00",
+      "message": "feat(admin/products): build admin product create/edit form"
     }
   ],
   "last_commit_date": "2024-11-14T14:46:00"
