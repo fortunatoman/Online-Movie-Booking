@@ -659,6 +659,10 @@
     {
       "date": "2024-11-14T14:46:00",
       "message": "feat(frontend/products): add product search bar with autocomplete"
+    },
+    {
+      "date": "2024-11-14T14:46:00",
+      "message": "feat(frontend/products): create filter sidebar component"
     }
   ],
   "last_commit_date": "2024-11-14T14:46:00"
