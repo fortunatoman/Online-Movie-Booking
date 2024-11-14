@@ -631,6 +631,10 @@
     {
       "date": "2024-11-14T14:46:00",
       "message": "feat: implement featured products endpoint"
+    },
+    {
+      "date": "2024-11-14T14:46:00",
+      "message": "feat: add related products suggestion"
     }
   ],
   "last_commit_date": "2024-11-14T14:46:00"
