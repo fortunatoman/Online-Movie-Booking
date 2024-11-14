@@ -691,6 +691,10 @@
     {
       "date": "2024-11-14T14:46:00",
       "message": "feat(categories): implement category slug generation"
+    },
+    {
+      "date": "2024-11-14T14:46:00",
+      "message": "feat(categories): add category image upload"
     }
   ],
   "last_commit_date": "2024-11-14T14:46:00"
