@@ -683,6 +683,10 @@
     {
       "date": "2024-11-14T14:46:00",
       "message": "feat(categories): implement CRUD endpoints for categories"
+    },
+    {
+      "date": "2024-11-14T14:46:00",
+      "message": "feat(categories): add nested category tree endpoint"
     }
   ],
   "last_commit_date": "2024-11-14T14:46:00"
