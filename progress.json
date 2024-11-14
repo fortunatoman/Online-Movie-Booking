@@ -623,7 +623,11 @@
     {
       "date": "2024-11-13T10:35:00",
       "message": "feat: implement full-text search with PostgreSQL tsvector"
+    },
+    {
+      "date": "2024-11-14T14:46:00",
+      "message": "feat: add product filtering by category and price range"
     }
   ],
-  "last_commit_date": "2024-11-13T10:35:00"
+  "last_commit_date": "2024-11-14T14:46:00"
 }
