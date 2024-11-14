@@ -655,6 +655,10 @@
     {
       "date": "2024-11-14T14:46:00",
       "message": "feat(frontend/products): implement product variant selector"
+    },
+    {
+      "date": "2024-11-14T14:46:00",
+      "message": "feat(frontend/products): add product search bar with autocomplete"
     }
   ],
   "last_commit_date": "2024-11-14T14:46:00"
