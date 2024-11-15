@@ -719,6 +719,10 @@
     {
       "date": "2024-11-15T09:02:00",
       "message": "feat(cart): implement remove item from cart"
+    },
+    {
+      "date": "2024-11-15T09:02:00",
+      "message": "feat(cart): add get cart with totals calculation"
     }
   ],
   "last_commit_date": "2024-11-15T09:02:00"
