@@ -723,6 +723,10 @@
     {
       "date": "2024-11-15T09:02:00",
       "message": "feat(cart): add get cart with totals calculation"
+    },
+    {
+      "date": "2024-11-15T09:02:00",
+      "message": "feat(cart): implement clear cart endpoint"
     }
   ],
   "last_commit_date": "2024-11-15T09:02:00"
