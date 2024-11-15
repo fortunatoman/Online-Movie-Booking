@@ -711,6 +711,10 @@
     {
       "date": "2024-11-14T14:46:00",
       "message": "feat(cart): implement add item to cart endpoint"
+    },
+    {
+      "date": "2024-11-14T14:46:00",
+      "message": "feat(cart): add update cart item quantity"
     }
   ],
   "last_commit_date": "2024-11-14T14:46:00"
