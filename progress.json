@@ -715,7 +715,11 @@
     {
       "date": "2024-11-14T14:46:00",
       "message": "feat(cart): add update cart item quantity"
+    },
+    {
+      "date": "2024-11-15T09:02:00",
+      "message": "feat(cart): implement remove item from cart"
     }
   ],
-  "last_commit_date": "2024-11-14T14:46:00"
+  "last_commit_date": "2024-11-15T09:02:00"
 }
