@@ -783,6 +783,10 @@
     {
       "date": "2024-11-17T19:06:00",
       "message": "feat(orders): add get order by ID endpoint"
+    },
+    {
+      "date": "2024-11-17T19:06:00",
+      "message": "feat(orders): implement list user orders with pagination"
     }
   ],
   "last_commit_date": "2024-11-17T19:06:00"
