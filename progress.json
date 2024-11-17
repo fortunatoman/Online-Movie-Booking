@@ -739,6 +739,10 @@
     {
       "date": "2024-11-17T19:06:00",
       "message": "feat(cart): add cart merge on user login"
+    },
+    {
+      "date": "2024-11-17T19:06:00",
+      "message": "feat(wishlist): implement add/remove wishlist items"
     }
   ],
   "last_commit_date": "2024-11-17T19:06:00"
