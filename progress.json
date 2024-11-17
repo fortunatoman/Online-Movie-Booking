@@ -747,6 +747,10 @@
     {
       "date": "2024-11-17T19:06:00",
       "message": "feat(wishlist): add get user wishlist endpoint"
+    },
+    {
+      "date": "2024-11-17T19:06:00",
+      "message": "feat(wishlist): implement move wishlist item to cart"
     }
   ],
   "last_commit_date": "2024-11-17T19:06:00"
