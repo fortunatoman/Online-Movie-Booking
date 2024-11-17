@@ -735,7 +735,11 @@
     {
       "date": "2024-11-15T09:02:00",
       "message": "feat(cart): implement guest cart with session ID"
+    },
+    {
+      "date": "2024-11-17T19:06:00",
+      "message": "feat(cart): add cart merge on user login"
     }
   ],
-  "last_commit_date": "2024-11-15T09:02:00"
+  "last_commit_date": "2024-11-17T19:06:00"
 }
