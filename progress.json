@@ -731,6 +731,10 @@
     {
       "date": "2024-11-15T09:02:00",
       "message": "feat(cart): add coupon code application to cart"
+    },
+    {
+      "date": "2024-11-15T09:02:00",
+      "message": "feat(cart): implement guest cart with session ID"
     }
   ],
   "last_commit_date": "2024-11-15T09:02:00"
