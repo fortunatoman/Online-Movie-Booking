@@ -775,6 +775,10 @@
     {
       "date": "2024-11-17T19:06:00",
       "message": "test(cart): add tests for cart service logic"
+    },
+    {
+      "date": "2024-11-17T19:06:00",
+      "message": "feat(orders): implement place order from cart endpoint"
     }
   ],
   "last_commit_date": "2024-11-17T19:06:00"
