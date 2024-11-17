@@ -751,6 +751,10 @@
     {
       "date": "2024-11-17T19:06:00",
       "message": "feat(wishlist): implement move wishlist item to cart"
+    },
+    {
+      "date": "2024-11-17T19:06:00",
+      "message": "feat(frontend/cart): build shopping cart sidebar"
     }
   ],
   "last_commit_date": "2024-11-17T19:06:00"
