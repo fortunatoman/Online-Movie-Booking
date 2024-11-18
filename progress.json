@@ -871,6 +871,10 @@
     {
       "date": "2024-11-18T16:41:00",
       "message": "feat(payments): add payment failure retry logic"
+    },
+    {
+      "date": "2024-11-18T16:41:00",
+      "message": "feat(payments): implement tax calculation by region"
     }
   ],
   "last_commit_date": "2024-11-18T16:41:00"
