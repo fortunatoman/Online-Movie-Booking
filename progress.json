@@ -823,6 +823,10 @@
     {
       "date": "2024-11-18T16:41:00",
       "message": "feat(frontend/orders): create order history page"
+    },
+    {
+      "date": "2024-11-18T16:41:00",
+      "message": "feat(frontend/orders): add order detail page with timeline"
     }
   ],
   "last_commit_date": "2024-11-18T16:41:00"
