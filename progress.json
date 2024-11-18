@@ -839,6 +839,10 @@
     {
       "date": "2024-11-18T16:41:00",
       "message": "feat(payments): integrate Stripe for payment processing"
+    },
+    {
+      "date": "2024-11-18T16:41:00",
+      "message": "feat(payments): implement create payment intent endpoint"
     }
   ],
   "last_commit_date": "2024-11-18T16:41:00"
