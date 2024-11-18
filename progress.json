@@ -867,6 +867,10 @@
     {
       "date": "2024-11-18T16:41:00",
       "message": "feat(payments): implement subscription billing with Stripe"
+    },
+    {
+      "date": "2024-11-18T16:41:00",
+      "message": "feat(payments): add payment failure retry logic"
     }
   ],
   "last_commit_date": "2024-11-18T16:41:00"
