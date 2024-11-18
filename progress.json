@@ -795,7 +795,11 @@
     {
       "date": "2024-11-17T19:06:00",
       "message": "feat(orders): implement order status update by admin"
+    },
+    {
+      "date": "2024-11-18T16:41:00",
+      "message": "feat(orders): add order tracking information endpoint"
     }
   ],
-  "last_commit_date": "2024-11-17T19:06:00"
+  "last_commit_date": "2024-11-18T16:41:00"
 }
