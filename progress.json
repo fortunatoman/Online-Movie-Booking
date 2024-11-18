@@ -879,6 +879,10 @@
     {
       "date": "2024-11-18T16:41:00",
       "message": "feat(frontend/payments): build checkout flow component"
+    },
+    {
+      "date": "2024-11-18T16:41:00",
+      "message": "feat(frontend/payments): integrate Stripe Elements"
     }
   ],
   "last_commit_date": "2024-11-18T16:41:00"
