@@ -843,6 +843,10 @@
     {
       "date": "2024-11-18T16:41:00",
       "message": "feat(payments): implement create payment intent endpoint"
+    },
+    {
+      "date": "2024-11-18T16:41:00",
+      "message": "feat(payments): add Stripe webhook handler"
     }
   ],
   "last_commit_date": "2024-11-18T16:41:00"
