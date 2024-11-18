@@ -803,6 +803,10 @@
     {
       "date": "2024-11-18T16:41:00",
       "message": "feat(orders): implement order invoice PDF generation"
+    },
+    {
+      "date": "2024-11-18T16:41:00",
+      "message": "feat(orders): add admin list all orders with filters"
     }
   ],
   "last_commit_date": "2024-11-18T16:41:00"
