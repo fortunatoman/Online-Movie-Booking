@@ -863,6 +863,10 @@
     {
       "date": "2024-11-18T16:41:00",
       "message": "feat(payments): add PayPal payment integration"
+    },
+    {
+      "date": "2024-11-18T16:41:00",
+      "message": "feat(payments): implement subscription billing with Stripe"
     }
   ],
   "last_commit_date": "2024-11-18T16:41:00"
