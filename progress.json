@@ -887,6 +887,10 @@
     {
       "date": "2024-11-18T16:41:00",
       "message": "feat(frontend/payments): add order summary on checkout page"
+    },
+    {
+      "date": "2024-11-18T16:41:00",
+      "message": "feat(frontend/payments): implement payment method selection"
     }
   ],
   "last_commit_date": "2024-11-18T16:41:00"
