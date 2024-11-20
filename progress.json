@@ -907,6 +907,10 @@
     {
       "date": "2024-11-20T11:00:00",
       "message": "feat(reviews): implement update and delete own review"
+    },
+    {
+      "date": "2024-11-20T11:00:00",
+      "message": "feat(reviews): add admin moderation for reviews"
     }
   ],
   "last_commit_date": "2024-11-20T11:00:00"
