@@ -911,6 +911,10 @@
     {
       "date": "2024-11-20T11:00:00",
       "message": "feat(reviews): add admin moderation for reviews"
+    },
+    {
+      "date": "2024-11-20T11:00:00",
+      "message": "feat(reviews): implement review helpful votes"
     }
   ],
   "last_commit_date": "2024-11-20T11:00:00"
