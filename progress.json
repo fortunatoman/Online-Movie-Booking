@@ -919,6 +919,10 @@
     {
       "date": "2024-11-20T11:00:00",
       "message": "feat(reviews): add average rating aggregation on product"
+    },
+    {
+      "date": "2024-11-20T11:00:00",
+      "message": "feat(frontend/reviews): build review list component"
     }
   ],
   "last_commit_date": "2024-11-20T11:00:00"
