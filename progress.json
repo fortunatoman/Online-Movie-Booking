@@ -935,6 +935,10 @@
     {
       "date": "2024-11-21T11:11:00",
       "message": "feat(notifications): implement in-app notification creation"
+    },
+    {
+      "date": "2024-11-21T11:11:00",
+      "message": "feat(notifications): add get user notifications endpoint"
     }
   ],
   "last_commit_date": "2024-11-21T11:11:00"
