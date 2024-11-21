@@ -959,6 +959,10 @@
     {
       "date": "2024-11-21T11:11:00",
       "message": "feat(notifications): implement email notification templates"
+    },
+    {
+      "date": "2024-11-21T11:11:00",
+      "message": "feat(notifications): add notification preference settings"
     }
   ],
   "last_commit_date": "2024-11-21T11:11:00"
