@@ -967,6 +967,10 @@
     {
       "date": "2024-11-21T11:11:00",
       "message": "feat(frontend/notifications): build notification bell with badge"
+    },
+    {
+      "date": "2024-11-21T11:11:00",
+      "message": "feat(frontend/notifications): add notification dropdown panel"
     }
   ],
   "last_commit_date": "2024-11-21T11:11:00"
