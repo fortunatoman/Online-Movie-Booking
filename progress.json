@@ -951,6 +951,10 @@
     {
       "date": "2024-11-21T11:11:00",
       "message": "feat(notifications): implement real-time notifications via WebSocket"
+    },
+    {
+      "date": "2024-11-21T11:11:00",
+      "message": "feat(notifications): add push notification support (FCM)"
     }
   ],
   "last_commit_date": "2024-11-21T11:11:00"
