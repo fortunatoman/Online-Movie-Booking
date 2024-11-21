@@ -947,6 +947,10 @@
     {
       "date": "2024-11-21T11:11:00",
       "message": "feat(notifications): add mark all notifications as read"
+    },
+    {
+      "date": "2024-11-21T11:11:00",
+      "message": "feat(notifications): implement real-time notifications via WebSocket"
     }
   ],
   "last_commit_date": "2024-11-21T11:11:00"
