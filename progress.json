@@ -995,6 +995,10 @@
     {
       "date": "2024-11-21T11:11:00",
       "message": "feat(media): implement delete file from S3 and database"
+    },
+    {
+      "date": "2024-11-21T11:11:00",
+      "message": "feat(media): add video upload support with processing queue"
     }
   ],
   "last_commit_date": "2024-11-21T11:11:00"
