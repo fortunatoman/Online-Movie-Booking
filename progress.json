@@ -943,6 +943,10 @@
     {
       "date": "2024-11-21T11:11:00",
       "message": "feat(notifications): implement mark notification as read"
+    },
+    {
+      "date": "2024-11-21T11:11:00",
+      "message": "feat(notifications): add mark all notifications as read"
     }
   ],
   "last_commit_date": "2024-11-21T11:11:00"
