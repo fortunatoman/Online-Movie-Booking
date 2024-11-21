@@ -983,6 +983,10 @@
     {
       "date": "2024-11-21T11:11:00",
       "message": "feat(media): add image resizing and optimization with Sharp"
+    },
+    {
+      "date": "2024-11-21T11:11:00",
+      "message": "feat(media): implement signed URL generation for private files"
     }
   ],
   "last_commit_date": "2024-11-21T11:11:00"
