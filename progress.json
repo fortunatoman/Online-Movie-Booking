@@ -975,6 +975,10 @@
     {
       "date": "2024-11-21T11:11:00",
       "message": "feat(frontend/notifications): create notifications settings page"
+    },
+    {
+      "date": "2024-11-21T11:11:00",
+      "message": "feat(media): implement file upload to AWS S3"
     }
   ],
   "last_commit_date": "2024-11-21T11:11:00"
