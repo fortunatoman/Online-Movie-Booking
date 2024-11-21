@@ -1003,6 +1003,10 @@
     {
       "date": "2024-11-21T11:11:00",
       "message": "feat(media): implement CDN integration for static assets"
+    },
+    {
+      "date": "2024-11-21T11:11:00",
+      "message": "feat(frontend/media): build drag-and-drop file uploader component"
     }
   ],
   "last_commit_date": "2024-11-21T11:11:00"
