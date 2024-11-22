@@ -1071,6 +1071,10 @@
     {
       "date": "2024-11-22T17:20:00",
       "message": "feat(admin): add new users registration trend chart"
+    },
+    {
+      "date": "2024-11-22T17:20:00",
+      "message": "feat(admin): implement recent orders widget"
     }
   ],
   "last_commit_date": "2024-11-22T17:20:00"
