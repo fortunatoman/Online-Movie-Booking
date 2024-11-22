@@ -1039,6 +1039,10 @@
     {
       "date": "2024-11-22T17:20:00",
       "message": "feat(search): add faceted search with aggregations"
+    },
+    {
+      "date": "2024-11-22T17:20:00",
+      "message": "feat(frontend/search): build global search bar component"
     }
   ],
   "last_commit_date": "2024-11-22T17:20:00"
