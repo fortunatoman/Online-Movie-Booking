@@ -1007,6 +1007,10 @@
     {
       "date": "2024-11-21T11:11:00",
       "message": "feat(frontend/media): build drag-and-drop file uploader component"
+    },
+    {
+      "date": "2024-11-21T11:11:00",
+      "message": "feat(frontend/media): add media library browser in admin"
     }
   ],
   "last_commit_date": "2024-11-21T11:11:00"
