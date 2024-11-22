@@ -1015,6 +1015,10 @@
     {
       "date": "2024-11-22T17:20:00",
       "message": "feat(frontend/media): implement upload progress indicator"
+    },
+    {
+      "date": "2024-11-22T17:20:00",
+      "message": "feat(search): implement global search endpoint"
     }
   ],
   "last_commit_date": "2024-11-22T17:20:00"
