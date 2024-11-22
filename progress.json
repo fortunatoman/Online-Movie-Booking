@@ -1091,6 +1091,10 @@
     {
       "date": "2024-11-22T17:20:00",
       "message": "feat(admin): implement export dashboard data to CSV"
+    },
+    {
+      "date": "2024-11-22T17:20:00",
+      "message": "feat(admin): add admin settings management page"
     }
   ],
   "last_commit_date": "2024-11-22T17:20:00"
