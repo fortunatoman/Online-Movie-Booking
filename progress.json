@@ -1011,7 +1011,11 @@
     {
       "date": "2024-11-21T11:11:00",
       "message": "feat(frontend/media): add media library browser in admin"
+    },
+    {
+      "date": "2024-11-22T17:20:00",
+      "message": "feat(frontend/media): implement upload progress indicator"
     }
   ],
-  "last_commit_date": "2024-11-21T11:11:00"
+  "last_commit_date": "2024-11-22T17:20:00"
 }
