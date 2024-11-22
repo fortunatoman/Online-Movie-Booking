@@ -1063,6 +1063,10 @@
     {
       "date": "2024-11-22T17:20:00",
       "message": "feat(admin): add revenue chart with date range selector"
+    },
+    {
+      "date": "2024-11-22T17:20:00",
+      "message": "feat(admin): implement top-selling products report"
     }
   ],
   "last_commit_date": "2024-11-22T17:20:00"
