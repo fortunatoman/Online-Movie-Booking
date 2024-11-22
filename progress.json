@@ -1107,6 +1107,10 @@
     {
       "date": "2024-11-22T17:20:00",
       "message": "docs(api): document user management endpoints"
+    },
+    {
+      "date": "2024-11-22T17:20:00",
+      "message": "docs(api): add product endpoints to Swagger UI"
     }
   ],
   "last_commit_date": "2024-11-22T17:20:00"
