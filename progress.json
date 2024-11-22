@@ -1047,6 +1047,10 @@
     {
       "date": "2024-11-22T17:20:00",
       "message": "feat(frontend/search): add search results page"
+    },
+    {
+      "date": "2024-11-22T17:20:00",
+      "message": "feat(frontend/search): implement recent searches history"
     }
   ],
   "last_commit_date": "2024-11-22T17:20:00"
