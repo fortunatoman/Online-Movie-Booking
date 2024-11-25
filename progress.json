@@ -1123,7 +1123,11 @@
     {
       "date": "2024-11-22T17:20:00",
       "message": "docs(api): document error codes and error response schema"
+    },
+    {
+      "date": "2024-11-25T14:47:00",
+      "message": "docs(api): add authentication guide to API documentation"
     }
   ],
-  "last_commit_date": "2024-11-22T17:20:00"
+  "last_commit_date": "2024-11-25T14:47:00"
 }
