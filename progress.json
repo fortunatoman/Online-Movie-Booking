@@ -1147,6 +1147,10 @@
     {
       "date": "2024-11-25T14:47:00",
       "message": "feat(ui): create Dropdown/Select component"
+    },
+    {
+      "date": "2024-11-25T14:47:00",
+      "message": "feat(ui): add Toast/Snackbar notification component"
     }
   ],
   "last_commit_date": "2024-11-25T14:47:00"
