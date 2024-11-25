@@ -1199,6 +1199,10 @@
     {
       "date": "2024-11-25T14:47:00",
       "message": "feat(ui): add Checkbox and Radio group components"
+    },
+    {
+      "date": "2024-11-25T14:47:00",
+      "message": "feat(ui): implement Switch/Toggle component"
     }
   ],
   "last_commit_date": "2024-11-25T14:47:00"
