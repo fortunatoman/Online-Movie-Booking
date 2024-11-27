@@ -1243,6 +1243,10 @@
     {
       "date": "2024-11-27T13:19:00",
       "message": "feat(layout): build main application layout with header and footer"
+    },
+    {
+      "date": "2024-11-27T13:19:00",
+      "message": "feat(layout): implement responsive header with mobile hamburger menu"
     }
   ],
   "last_commit_date": "2024-11-27T13:19:00"
