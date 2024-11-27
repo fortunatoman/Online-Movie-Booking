@@ -1211,6 +1211,10 @@
     {
       "date": "2024-11-27T13:19:00",
       "message": "feat(ui): add Tag/Chip component"
+    },
+    {
+      "date": "2024-11-27T13:19:00",
+      "message": "feat(ui): implement empty state placeholder component"
     }
   ],
   "last_commit_date": "2024-11-27T13:19:00"
