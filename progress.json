@@ -1207,7 +1207,11 @@
     {
       "date": "2024-11-25T14:47:00",
       "message": "feat(ui): create Slider/Range input component"
+    },
+    {
+      "date": "2024-11-27T13:19:00",
+      "message": "feat(ui): add Tag/Chip component"
     }
   ],
-  "last_commit_date": "2024-11-25T14:47:00"
+  "last_commit_date": "2024-11-27T13:19:00"
 }
