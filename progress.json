@@ -1235,6 +1235,10 @@
     {
       "date": "2024-11-27T13:19:00",
       "message": "feat(ui): add ProgressBar component"
+    },
+    {
+      "date": "2024-11-27T13:19:00",
+      "message": "feat(ui): implement Spinner/Loader component"
     }
   ],
   "last_commit_date": "2024-11-27T13:19:00"
