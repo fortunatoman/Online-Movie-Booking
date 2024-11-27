@@ -1247,6 +1247,10 @@
     {
       "date": "2024-11-27T13:19:00",
       "message": "feat(layout): implement responsive header with mobile hamburger menu"
+    },
+    {
+      "date": "2024-11-27T13:19:00",
+      "message": "feat(layout): add sticky navigation bar"
     }
   ],
   "last_commit_date": "2024-11-27T13:19:00"
