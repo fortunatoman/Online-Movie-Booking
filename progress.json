@@ -1219,6 +1219,10 @@
     {
       "date": "2024-11-27T13:19:00",
       "message": "feat(ui): create error boundary component"
+    },
+    {
+      "date": "2024-11-27T13:19:00",
+      "message": "feat(ui): add ConfirmDialog component"
     }
   ],
   "last_commit_date": "2024-11-27T13:19:00"
