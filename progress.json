@@ -1259,6 +1259,10 @@
     {
       "date": "2024-11-27T13:19:00",
       "message": "feat(layout): add back-to-top button component"
+    },
+    {
+      "date": "2024-11-27T13:19:00",
+      "message": "feat(layout): implement page transition animations"
     }
   ],
   "last_commit_date": "2024-11-27T13:19:00"
