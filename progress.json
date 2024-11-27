@@ -1231,6 +1231,10 @@
     {
       "date": "2024-11-27T13:19:00",
       "message": "feat(ui): create Stepper component for multi-step forms"
+    },
+    {
+      "date": "2024-11-27T13:19:00",
+      "message": "feat(ui): add ProgressBar component"
     }
   ],
   "last_commit_date": "2024-11-27T13:19:00"
