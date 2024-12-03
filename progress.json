@@ -1279,6 +1279,10 @@
     {
       "date": "2024-12-03T16:17:00",
       "message": "feat(layout): add responsive grid system utilities"
+    },
+    {
+      "date": "2024-12-03T16:17:00",
+      "message": "feat(home): build hero section with CTA buttons"
     }
   ],
   "last_commit_date": "2024-12-03T16:17:00"
