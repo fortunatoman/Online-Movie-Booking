@@ -1283,6 +1283,10 @@
     {
       "date": "2024-12-03T16:17:00",
       "message": "feat(home): build hero section with CTA buttons"
+    },
+    {
+      "date": "2024-12-03T16:17:00",
+      "message": "feat(home): add featured categories section"
     }
   ],
   "last_commit_date": "2024-12-03T16:17:00"
