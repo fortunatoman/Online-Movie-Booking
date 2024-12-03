@@ -1287,6 +1287,10 @@
     {
       "date": "2024-12-03T16:17:00",
       "message": "feat(home): add featured categories section"
+    },
+    {
+      "date": "2024-12-03T16:17:00",
+      "message": "feat(home): implement featured products carousel"
     }
   ],
   "last_commit_date": "2024-12-03T16:17:00"
