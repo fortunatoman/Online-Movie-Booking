@@ -1295,6 +1295,10 @@
     {
       "date": "2024-12-03T16:17:00",
       "message": "feat(home): add testimonials section"
+    },
+    {
+      "date": "2024-12-03T16:17:00",
+      "message": "feat(home): implement newsletter subscription section"
     }
   ],
   "last_commit_date": "2024-12-03T16:17:00"
