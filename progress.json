@@ -1267,7 +1267,11 @@
     {
       "date": "2024-11-27T13:19:00",
       "message": "feat(layout): add 404 Not Found page"
+    },
+    {
+      "date": "2024-12-03T16:17:00",
+      "message": "feat(layout): create 500 error page"
     }
   ],
-  "last_commit_date": "2024-11-27T13:19:00"
+  "last_commit_date": "2024-12-03T16:17:00"
 }
