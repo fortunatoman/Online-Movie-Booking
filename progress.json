@@ -1291,6 +1291,10 @@
     {
       "date": "2024-12-03T16:17:00",
       "message": "feat(home): implement featured products carousel"
+    },
+    {
+      "date": "2024-12-03T16:17:00",
+      "message": "feat(home): add testimonials section"
     }
   ],
   "last_commit_date": "2024-12-03T16:17:00"
