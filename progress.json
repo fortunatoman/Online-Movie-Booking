@@ -1343,6 +1343,10 @@
     {
       "date": "2024-12-04T16:24:00",
       "message": "perf: add image lazy loading with Intersection Observer"
+    },
+    {
+      "date": "2024-12-04T16:24:00",
+      "message": "perf: optimize bundle size with tree shaking"
     }
   ],
   "last_commit_date": "2024-12-04T16:24:00"
