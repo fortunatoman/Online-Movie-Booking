@@ -1383,6 +1383,10 @@
     {
       "date": "2024-12-04T16:24:00",
       "message": "security: implement input sanitization to prevent XSS"
+    },
+    {
+      "date": "2024-12-04T16:24:00",
+      "message": "security: add CSRF protection with double-submit cookie pattern"
     }
   ],
   "last_commit_date": "2024-12-04T16:24:00"
