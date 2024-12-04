@@ -1363,6 +1363,10 @@
     {
       "date": "2024-12-04T16:24:00",
       "message": "perf: implement database query optimization with N+1 fix"
+    },
+    {
+      "date": "2024-12-04T16:24:00",
+      "message": "perf: add response compression with gzip/brotli"
     }
   ],
   "last_commit_date": "2024-12-04T16:24:00"
