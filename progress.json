@@ -1399,6 +1399,10 @@
     {
       "date": "2024-12-04T16:24:00",
       "message": "security: implement secure cookie flags (HttpOnly, Secure, SameSite)"
+    },
+    {
+      "date": "2024-12-04T16:24:00",
+      "message": "security: add brute force protection on login endpoint"
     }
   ],
   "last_commit_date": "2024-12-04T16:24:00"
