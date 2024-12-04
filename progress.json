@@ -1403,6 +1403,10 @@
     {
       "date": "2024-12-04T16:24:00",
       "message": "security: add brute force protection on login endpoint"
+    },
+    {
+      "date": "2024-12-04T16:24:00",
+      "message": "security: implement API key rotation mechanism"
     }
   ],
   "last_commit_date": "2024-12-04T16:24:00"
