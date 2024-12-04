@@ -1323,6 +1323,10 @@
     {
       "date": "2024-12-04T16:24:00",
       "message": "feat(theme): implement color palette customization"
+    },
+    {
+      "date": "2024-12-04T16:24:00",
+      "message": "feat(theme): add RTL (right-to-left) layout support"
     }
   ],
   "last_commit_date": "2024-12-04T16:24:00"
