@@ -1311,6 +1311,10 @@
     {
       "date": "2024-12-03T16:17:00",
       "message": "feat(theme): implement dark mode toggle with system preference detection"
+    },
+    {
+      "date": "2024-12-03T16:17:00",
+      "message": "feat(theme): add theme persistence to localStorage"
     }
   ],
   "last_commit_date": "2024-12-03T16:17:00"
