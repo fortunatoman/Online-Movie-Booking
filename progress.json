@@ -1391,6 +1391,10 @@
     {
       "date": "2024-12-04T16:24:00",
       "message": "security: implement SQL injection prevention with parameterized queries"
+    },
+    {
+      "date": "2024-12-04T16:24:00",
+      "message": "security: add Content Security Policy headers"
     }
   ],
   "last_commit_date": "2024-12-04T16:24:00"
