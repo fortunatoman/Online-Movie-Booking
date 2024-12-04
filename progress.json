@@ -1367,6 +1367,10 @@
     {
       "date": "2024-12-04T16:24:00",
       "message": "perf: add response compression with gzip/brotli"
+    },
+    {
+      "date": "2024-12-04T16:24:00",
+      "message": "perf: implement HTTP/2 support"
     }
   ],
   "last_commit_date": "2024-12-04T16:24:00"
