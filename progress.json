@@ -1447,6 +1447,10 @@
     {
       "date": "2024-12-06T09:41:00",
       "message": "test: add load tests with k6 for API endpoints"
+    },
+    {
+      "date": "2024-12-06T09:41:00",
+      "message": "test: implement contract tests between frontend and backend"
     }
   ],
   "last_commit_date": "2024-12-06T09:41:00"
