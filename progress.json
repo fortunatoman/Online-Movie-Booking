@@ -1451,6 +1451,10 @@
     {
       "date": "2024-12-06T09:41:00",
       "message": "test: implement contract tests between frontend and backend"
+    },
+    {
+      "date": "2024-12-06T09:41:00",
+      "message": "test: add accessibility tests with axe-core"
     }
   ],
   "last_commit_date": "2024-12-06T09:41:00"
