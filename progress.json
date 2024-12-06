@@ -1459,6 +1459,10 @@
     {
       "date": "2024-12-06T09:41:00",
       "message": "test: implement visual regression tests with Percy"
+    },
+    {
+      "date": "2024-12-06T09:41:00",
+      "message": "test: add test factories and fixtures"
     }
   ],
   "last_commit_date": "2024-12-06T09:41:00"
