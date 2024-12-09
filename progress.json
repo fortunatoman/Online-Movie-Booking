@@ -1519,6 +1519,10 @@
     {
       "date": "2024-12-09T14:06:00",
       "message": "ci: implement semantic versioning and release automation"
+    },
+    {
+      "date": "2024-12-09T14:06:00",
+      "message": "ci: add code coverage reporting to PR comments"
     }
   ],
   "last_commit_date": "2024-12-09T14:06:00"
