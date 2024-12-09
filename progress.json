@@ -1495,6 +1495,10 @@
     {
       "date": "2024-12-06T09:41:00",
       "message": "ci: implement Docker build and push to container registry"
+    },
+    {
+      "date": "2024-12-06T09:41:00",
+      "message": "ci: add staging deployment pipeline"
     }
   ],
   "last_commit_date": "2024-12-06T09:41:00"
