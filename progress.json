@@ -1523,6 +1523,10 @@
     {
       "date": "2024-12-09T14:06:00",
       "message": "ci: add code coverage reporting to PR comments"
+    },
+    {
+      "date": "2024-12-09T14:06:00",
+      "message": "ci: implement Lighthouse CI for performance budgets"
     }
   ],
   "last_commit_date": "2024-12-09T14:06:00"
