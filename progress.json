@@ -1515,6 +1515,10 @@
     {
       "date": "2024-12-09T14:06:00",
       "message": "ci: add automated rollback on deployment failure"
+    },
+    {
+      "date": "2024-12-09T14:06:00",
+      "message": "ci: implement semantic versioning and release automation"
     }
   ],
   "last_commit_date": "2024-12-09T14:06:00"
