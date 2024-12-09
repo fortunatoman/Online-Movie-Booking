@@ -1527,6 +1527,10 @@
     {
       "date": "2024-12-09T14:06:00",
       "message": "ci: implement Lighthouse CI for performance budgets"
+    },
+    {
+      "date": "2024-12-09T14:06:00",
+      "message": "ci: add SAST scanning with CodeQL"
     }
   ],
   "last_commit_date": "2024-12-09T14:06:00"
