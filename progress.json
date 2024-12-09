@@ -1503,6 +1503,10 @@
     {
       "date": "2024-12-09T14:06:00",
       "message": "ci: implement production deployment with manual approval"
+    },
+    {
+      "date": "2024-12-09T14:06:00",
+      "message": "ci: add automated database migration in deployment pipeline"
     }
   ],
   "last_commit_date": "2024-12-09T14:06:00"
