@@ -1555,6 +1555,10 @@
     {
       "date": "2024-12-11T10:14:00",
       "message": "infra: add RDS PostgreSQL instance with Multi-AZ"
+    },
+    {
+      "date": "2024-12-11T10:14:00",
+      "message": "infra: configure ElastiCache Redis cluster"
     }
   ],
   "last_commit_date": "2024-12-11T10:14:00"
