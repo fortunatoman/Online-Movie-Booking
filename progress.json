@@ -1587,6 +1587,10 @@
     {
       "date": "2024-12-11T10:14:00",
       "message": "infra: set up CloudWatch alarms and dashboards"
+    },
+    {
+      "date": "2024-12-11T10:14:00",
+      "message": "infra: configure centralized logging with CloudWatch Logs"
     }
   ],
   "last_commit_date": "2024-12-11T10:14:00"
