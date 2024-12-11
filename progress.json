@@ -1643,6 +1643,10 @@
     {
       "date": "2024-12-11T10:14:00",
       "message": "feat(email): create welcome email template"
+    },
+    {
+      "date": "2024-12-11T10:14:00",
+      "message": "feat(email): add email verification template"
     }
   ],
   "last_commit_date": "2024-12-11T10:14:00"
