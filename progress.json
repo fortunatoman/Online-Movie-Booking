@@ -1639,6 +1639,10 @@
     {
       "date": "2024-12-11T10:14:00",
       "message": "feat(monitoring): add real user monitoring (RUM) for frontend"
+    },
+    {
+      "date": "2024-12-11T10:14:00",
+      "message": "feat(email): create welcome email template"
     }
   ],
   "last_commit_date": "2024-12-11T10:14:00"
