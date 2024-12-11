@@ -1543,6 +1543,10 @@
     {
       "date": "2024-12-11T10:14:00",
       "message": "infra: create Terraform modules for AWS infrastructure"
+    },
+    {
+      "date": "2024-12-11T10:14:00",
+      "message": "infra: configure VPC with public and private subnets"
     }
   ],
   "last_commit_date": "2024-12-11T10:14:00"
