@@ -1563,6 +1563,10 @@
     {
       "date": "2024-12-11T10:14:00",
       "message": "infra: set up S3 bucket with lifecycle policies"
+    },
+    {
+      "date": "2024-12-11T10:14:00",
+      "message": "infra: configure CloudFront distribution for CDN"
     }
   ],
   "last_commit_date": "2024-12-11T10:14:00"
