@@ -1551,6 +1551,10 @@
     {
       "date": "2024-12-11T10:14:00",
       "message": "infra: set up ECS cluster for container orchestration"
+    },
+    {
+      "date": "2024-12-11T10:14:00",
+      "message": "infra: add RDS PostgreSQL instance with Multi-AZ"
     }
   ],
   "last_commit_date": "2024-12-11T10:14:00"
