@@ -1723,6 +1723,10 @@
     {
       "date": "2024-12-12T09:21:00",
       "message": "feat(frontend/realtime): build live chat widget component"
+    },
+    {
+      "date": "2024-12-12T09:21:00",
+      "message": "feat(frontend/realtime): add Socket.IO client integration"
     }
   ],
   "last_commit_date": "2024-12-12T09:21:00"
