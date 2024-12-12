@@ -1751,6 +1751,10 @@
     {
       "date": "2024-12-12T09:21:00",
       "message": "feat(i18n): implement pluralization rules"
+    },
+    {
+      "date": "2024-12-12T09:21:00",
+      "message": "feat(i18n): add RTL stylesheet for Arabic support"
     }
   ],
   "last_commit_date": "2024-12-12T09:21:00"
