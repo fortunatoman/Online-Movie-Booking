@@ -1763,6 +1763,10 @@
     {
       "date": "2024-12-12T09:21:00",
       "message": "a11y: add ARIA labels to all interactive elements"
+    },
+    {
+      "date": "2024-12-12T09:21:00",
+      "message": "a11y: implement keyboard navigation for all components"
     }
   ],
   "last_commit_date": "2024-12-12T09:21:00"
