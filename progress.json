@@ -1719,6 +1719,10 @@
     {
       "date": "2024-12-12T09:21:00",
       "message": "feat(realtime): implement rooms for scoped notifications"
+    },
+    {
+      "date": "2024-12-12T09:21:00",
+      "message": "feat(frontend/realtime): build live chat widget component"
     }
   ],
   "last_commit_date": "2024-12-12T09:21:00"
