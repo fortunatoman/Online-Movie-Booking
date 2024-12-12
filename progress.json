@@ -1747,6 +1747,10 @@
     {
       "date": "2024-12-12T09:21:00",
       "message": "feat(i18n): add locale-aware date and currency formatting"
+    },
+    {
+      "date": "2024-12-12T09:21:00",
+      "message": "feat(i18n): implement pluralization rules"
     }
   ],
   "last_commit_date": "2024-12-12T09:21:00"
