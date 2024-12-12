@@ -1663,6 +1663,10 @@
     {
       "date": "2024-12-12T09:21:00",
       "message": "feat(email): implement order delivered email template"
+    },
+    {
+      "date": "2024-12-12T09:21:00",
+      "message": "feat(email): create order cancellation email template"
     }
   ],
   "last_commit_date": "2024-12-12T09:21:00"
