@@ -1687,6 +1687,10 @@
     {
       "date": "2024-12-12T09:21:00",
       "message": "feat(email): add email bounce and complaint handling via webhooks"
+    },
+    {
+      "date": "2024-12-12T09:21:00",
+      "message": "feat(realtime): set up Socket.IO server"
     }
   ],
   "last_commit_date": "2024-12-12T09:21:00"
