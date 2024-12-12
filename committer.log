@@ -1685,3 +1685,7 @@
 2026-02-23 04:17:12,675 - INFO - [OK] Commit created: feat(email): implement weekly digest email
 2026-02-23 04:17:14,737 - INFO - Pushed to GitHub: master
 2026-02-23 04:17:15,739 - INFO - Modified 3 files
+2026-02-23 04:17:16,139 - INFO - Created commit: feat(email): add unsubscribe link and preference m...
+2026-02-23 04:17:16,142 - INFO - [OK] Commit created: feat(email): add unsubscribe link and preference management
+2026-02-23 04:17:18,167 - INFO - Pushed to GitHub: master
+2026-02-23 04:17:19,170 - INFO - Modified 3 files
