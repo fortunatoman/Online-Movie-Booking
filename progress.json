@@ -1659,6 +1659,10 @@
     {
       "date": "2024-12-12T09:21:00",
       "message": "feat(email): add order shipped notification template"
+    },
+    {
+      "date": "2024-12-12T09:21:00",
+      "message": "feat(email): implement order delivered email template"
     }
   ],
   "last_commit_date": "2024-12-12T09:21:00"
