@@ -1795,6 +1795,10 @@
     {
       "date": "2024-12-16T17:36:00",
       "message": "feat(seo): implement React Helmet for dynamic meta tags"
+    },
+    {
+      "date": "2024-12-16T17:36:00",
+      "message": "feat(seo): add Open Graph and Twitter Card meta tags"
     }
   ],
   "last_commit_date": "2024-12-16T17:36:00"
