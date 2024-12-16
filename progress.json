@@ -1815,6 +1815,10 @@
     {
       "date": "2024-12-16T17:36:00",
       "message": "feat(seo): implement canonical URL tags"
+    },
+    {
+      "date": "2024-12-16T17:36:00",
+      "message": "feat(seo): add breadcrumb structured data"
     }
   ],
   "last_commit_date": "2024-12-16T17:36:00"
