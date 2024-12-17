@@ -1895,6 +1895,10 @@
     {
       "date": "2024-12-17T17:40:00",
       "message": "fix: resolve race condition in token refresh logic"
+    },
+    {
+      "date": "2024-12-17T17:40:00",
+      "message": "fix(cart): correct total price calculation with multiple discounts"
     }
   ],
   "last_commit_date": "2024-12-17T17:40:00"
