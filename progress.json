@@ -1899,6 +1899,10 @@
     {
       "date": "2024-12-17T17:40:00",
       "message": "fix(cart): correct total price calculation with multiple discounts"
+    },
+    {
+      "date": "2024-12-17T17:40:00",
+      "message": "fix(orders): handle edge case when order is placed with out-of-stock item"
     }
   ],
   "last_commit_date": "2024-12-17T17:40:00"
