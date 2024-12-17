@@ -1911,6 +1911,10 @@
     {
       "date": "2024-12-17T17:40:00",
       "message": "fix(search): handle empty search query gracefully"
+    },
+    {
+      "date": "2024-12-17T17:40:00",
+      "message": "fix(media): prevent duplicate file uploads"
     }
   ],
   "last_commit_date": "2024-12-17T17:40:00"
