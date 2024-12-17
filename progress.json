@@ -1935,6 +1935,10 @@
     {
       "date": "2024-12-17T17:40:00",
       "message": "fix: resolve foreign key violation on order cancellation"
+    },
+    {
+      "date": "2024-12-17T17:40:00",
+      "message": "fix(email): correct broken links in email templates"
     }
   ],
   "last_commit_date": "2024-12-17T17:40:00"
