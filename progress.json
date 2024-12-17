@@ -1915,6 +1915,10 @@
     {
       "date": "2024-12-17T17:40:00",
       "message": "fix(media): prevent duplicate file uploads"
+    },
+    {
+      "date": "2024-12-17T17:40:00",
+      "message": "fix(notifications): resolve WebSocket reconnection loop"
     }
   ],
   "last_commit_date": "2024-12-17T17:40:00"
