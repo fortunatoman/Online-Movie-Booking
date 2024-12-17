@@ -1931,6 +1931,10 @@
     {
       "date": "2024-12-17T17:40:00",
       "message": "fix: prevent memory leak in long-running job workers"
+    },
+    {
+      "date": "2024-12-17T17:40:00",
+      "message": "fix: resolve foreign key violation on order cancellation"
     }
   ],
   "last_commit_date": "2024-12-17T17:40:00"
