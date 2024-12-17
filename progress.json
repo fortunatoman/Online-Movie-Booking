@@ -1891,6 +1891,10 @@
     {
       "date": "2024-12-17T17:40:00",
       "message": "feat(pwa): implement background sync for failed requests"
+    },
+    {
+      "date": "2024-12-17T17:40:00",
+      "message": "fix: resolve race condition in token refresh logic"
     }
   ],
   "last_commit_date": "2024-12-17T17:40:00"
