@@ -1923,6 +1923,10 @@
     {
       "date": "2024-12-17T17:40:00",
       "message": "fix(ui): correct z-index stacking for modal on mobile"
+    },
+    {
+      "date": "2024-12-17T17:40:00",
+      "message": "fix(payments): handle Stripe webhook signature verification failure"
     }
   ],
   "last_commit_date": "2024-12-17T17:40:00"
