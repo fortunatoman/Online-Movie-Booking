@@ -1839,6 +1839,10 @@
     {
       "date": "2024-12-17T17:40:00",
       "message": "feat(analytics): implement session recording with Hotjar"
+    },
+    {
+      "date": "2024-12-17T17:40:00",
+      "message": "feat(analytics): add A/B testing framework with feature flags"
     }
   ],
   "last_commit_date": "2024-12-17T17:40:00"
