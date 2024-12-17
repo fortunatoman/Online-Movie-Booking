@@ -1835,7 +1835,11 @@
     {
       "date": "2024-12-16T17:36:00",
       "message": "feat(analytics): add Mixpanel for product analytics"
+    },
+    {
+      "date": "2024-12-17T17:40:00",
+      "message": "feat(analytics): implement session recording with Hotjar"
     }
   ],
-  "last_commit_date": "2024-12-16T17:36:00"
+  "last_commit_date": "2024-12-17T17:40:00"
 }
