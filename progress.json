@@ -1903,6 +1903,10 @@
     {
       "date": "2024-12-17T17:40:00",
       "message": "fix(orders): handle edge case when order is placed with out-of-stock item"
+    },
+    {
+      "date": "2024-12-17T17:40:00",
+      "message": "fix: resolve hydration mismatch in SSR mode"
     }
   ],
   "last_commit_date": "2024-12-17T17:40:00"
