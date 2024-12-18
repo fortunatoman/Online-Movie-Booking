@@ -1959,6 +1959,10 @@
     {
       "date": "2024-12-18T11:27:00",
       "message": "fix(admin): correct pagination offset calculation"
+    },
+    {
+      "date": "2024-12-18T11:27:00",
+      "message": "fix(reviews): prevent duplicate review submission on double-click"
     }
   ],
   "last_commit_date": "2024-12-18T11:27:00"
