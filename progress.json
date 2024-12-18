@@ -1955,6 +1955,10 @@
     {
       "date": "2024-12-18T11:27:00",
       "message": "fix: resolve infinite re-render in useEffect hook"
+    },
+    {
+      "date": "2024-12-18T11:27:00",
+      "message": "fix(admin): correct pagination offset calculation"
     }
   ],
   "last_commit_date": "2024-12-18T11:27:00"
