@@ -1991,6 +1991,10 @@
     {
       "date": "2024-12-18T11:27:00",
       "message": "fix: fix async context manager leak in DB sessions"
+    },
+    {
+      "date": "2024-12-18T11:27:00",
+      "message": "fix(stripe): handle declined card error response correctly"
     }
   ],
   "last_commit_date": "2024-12-18T11:27:00"
