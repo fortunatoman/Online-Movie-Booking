@@ -2011,6 +2011,10 @@
     {
       "date": "2024-12-18T11:27:00",
       "message": "refactor: replace class components with functional components"
+    },
+    {
+      "date": "2024-12-18T11:27:00",
+      "message": "refactor: consolidate duplicate query patterns into repository layer"
     }
   ],
   "last_commit_date": "2024-12-18T11:27:00"
