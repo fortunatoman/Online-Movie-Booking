@@ -1975,6 +1975,10 @@
     {
       "date": "2024-12-18T11:27:00",
       "message": "fix(upload): handle large file upload timeout gracefully"
+    },
+    {
+      "date": "2024-12-18T11:27:00",
+      "message": "fix(cors): allow credentials header in CORS configuration"
     }
   ],
   "last_commit_date": "2024-12-18T11:27:00"
