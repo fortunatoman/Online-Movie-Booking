@@ -1979,6 +1979,10 @@
     {
       "date": "2024-12-18T11:27:00",
       "message": "fix(cors): allow credentials header in CORS configuration"
+    },
+    {
+      "date": "2024-12-18T11:27:00",
+      "message": "fix(seo): resolve duplicate canonical URL tags"
     }
   ],
   "last_commit_date": "2024-12-18T11:27:00"
