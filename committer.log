@@ -2025,3 +2025,7 @@
 2026-02-23 04:22:26,599 - INFO - [OK] Commit created: refactor: consolidate duplicate query patterns into repository layer
 2026-02-23 04:22:29,189 - INFO - Pushed to GitHub: master
 2026-02-23 04:22:30,192 - INFO - Modified 3 files
+2026-02-23 04:22:30,544 - INFO - Created commit: refactor(api): standardize error response structur...
+2026-02-23 04:22:30,548 - INFO - [OK] Commit created: refactor(api): standardize error response structure across all endpoints
+2026-02-23 04:22:32,823 - INFO - Pushed to GitHub: master
+2026-02-23 04:22:33,825 - INFO - Modified 3 files
