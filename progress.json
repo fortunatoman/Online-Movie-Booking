@@ -1963,6 +1963,10 @@
     {
       "date": "2024-12-18T11:27:00",
       "message": "fix(reviews): prevent duplicate review submission on double-click"
+    },
+    {
+      "date": "2024-12-18T11:27:00",
+      "message": "fix(categories): fix circular reference in nested category tree"
     }
   ],
   "last_commit_date": "2024-12-18T11:27:00"
