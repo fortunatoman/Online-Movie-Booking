@@ -2007,6 +2007,10 @@
     {
       "date": "2024-12-18T11:27:00",
       "message": "refactor: move business logic from controller to service layer"
+    },
+    {
+      "date": "2024-12-18T11:27:00",
+      "message": "refactor: replace class components with functional components"
     }
   ],
   "last_commit_date": "2024-12-18T11:27:00"
