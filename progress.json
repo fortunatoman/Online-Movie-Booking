@@ -1947,6 +1947,10 @@
     {
       "date": "2024-12-18T11:27:00",
       "message": "fix(api): return 404 instead of 500 for missing resources"
+    },
+    {
+      "date": "2024-12-18T11:27:00",
+      "message": "fix(security): patch prototype pollution vulnerability in config parser"
     }
   ],
   "last_commit_date": "2024-12-18T11:27:00"
