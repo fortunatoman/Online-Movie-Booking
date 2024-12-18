@@ -1995,6 +1995,10 @@
     {
       "date": "2024-12-18T11:27:00",
       "message": "fix(stripe): handle declined card error response correctly"
+    },
+    {
+      "date": "2024-12-18T11:27:00",
+      "message": "fix(analytics): prevent tracking events in development mode"
     }
   ],
   "last_commit_date": "2024-12-18T11:27:00"
