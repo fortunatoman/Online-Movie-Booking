@@ -2051,6 +2051,10 @@
     {
       "date": "2024-12-19T12:16:00",
       "message": "refactor: extract API calls into custom hooks"
+    },
+    {
+      "date": "2024-12-19T12:16:00",
+      "message": "refactor(config): centralize all environment variable access"
     }
   ],
   "last_commit_date": "2024-12-19T12:16:00"
