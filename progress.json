@@ -2127,6 +2127,10 @@
     {
       "date": "2024-12-19T12:16:00",
       "message": "docs: document CI/CD pipeline flow"
+    },
+    {
+      "date": "2024-12-19T12:16:00",
+      "message": "docs: add testing guide with examples"
     }
   ],
   "last_commit_date": "2024-12-19T12:16:00"
