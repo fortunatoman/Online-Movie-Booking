@@ -2111,6 +2111,10 @@
     {
       "date": "2024-12-19T12:16:00",
       "message": "docs: write developer onboarding guide"
+    },
+    {
+      "date": "2024-12-19T12:16:00",
+      "message": "docs: document environment variables with descriptions"
     }
   ],
   "last_commit_date": "2024-12-19T12:16:00"
