@@ -2103,6 +2103,10 @@
     {
       "date": "2024-12-19T12:16:00",
       "message": "docs: update README with full project setup instructions"
+    },
+    {
+      "date": "2024-12-19T12:16:00",
+      "message": "docs: add architecture diagram to documentation"
     }
   ],
   "last_commit_date": "2024-12-19T12:16:00"
