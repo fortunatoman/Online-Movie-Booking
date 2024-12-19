@@ -2095,6 +2095,10 @@
     {
       "date": "2024-12-19T12:16:00",
       "message": "chore: fix critical vulnerability in minimist package"
+    },
+    {
+      "date": "2024-12-19T12:16:00",
+      "message": "chore: pin exact versions for production dependencies"
     }
   ],
   "last_commit_date": "2024-12-19T12:16:00"
