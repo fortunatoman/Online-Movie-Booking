@@ -2039,6 +2039,10 @@
     {
       "date": "2024-12-19T12:16:00",
       "message": "refactor(types): consolidate shared TypeScript types into common package"
+    },
+    {
+      "date": "2024-12-19T12:16:00",
+      "message": "refactor: apply dependency injection pattern to FastAPI routes"
     }
   ],
   "last_commit_date": "2024-12-19T12:16:00"
