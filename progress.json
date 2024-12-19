@@ -2079,6 +2079,10 @@
     {
       "date": "2024-12-19T12:16:00",
       "message": "chore: upgrade Stripe SDK to latest version"
+    },
+    {
+      "date": "2024-12-19T12:16:00",
+      "message": "chore: update FastAPI and Pydantic to latest versions"
     }
   ],
   "last_commit_date": "2024-12-19T12:16:00"
