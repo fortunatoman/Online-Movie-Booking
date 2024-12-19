@@ -2027,7 +2027,11 @@
     {
       "date": "2024-12-18T11:27:00",
       "message": "refactor(utils): split large utility file into domain-specific modules"
+    },
+    {
+      "date": "2024-12-19T12:16:00",
+      "message": "refactor: migrate from Redux to Zustand for state management"
     }
   ],
-  "last_commit_date": "2024-12-18T11:27:00"
+  "last_commit_date": "2024-12-19T12:16:00"
 }
