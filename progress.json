@@ -2083,6 +2083,10 @@
     {
       "date": "2024-12-19T12:16:00",
       "message": "chore: update FastAPI and Pydantic to latest versions"
+    },
+    {
+      "date": "2024-12-19T12:16:00",
+      "message": "chore: upgrade Tailwind CSS to v4"
     }
   ],
   "last_commit_date": "2024-12-19T12:16:00"
