@@ -2147,6 +2147,10 @@
     {
       "date": "2024-12-20T16:12:00",
       "message": "docs: write style guide for frontend components"
+    },
+    {
+      "date": "2024-12-20T16:12:00",
+      "message": "docs: add ADR (Architecture Decision Record) for tech stack choices"
     }
   ],
   "last_commit_date": "2024-12-20T16:12:00"
