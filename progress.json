@@ -2175,6 +2175,10 @@
     {
       "date": "2024-12-20T16:12:00",
       "message": "feat: add minimum order amount for coupon eligibility"
+    },
+    {
+      "date": "2024-12-20T16:12:00",
+      "message": "feat: implement coupon usage tracking per user"
     }
   ],
   "last_commit_date": "2024-12-20T16:12:00"
