@@ -2215,6 +2215,10 @@
     {
       "date": "2024-12-20T16:12:00",
       "message": "feat: add bulk inventory update endpoint"
+    },
+    {
+      "date": "2024-12-20T16:12:00",
+      "message": "feat: build stock management dashboard"
     }
   ],
   "last_commit_date": "2024-12-20T16:12:00"
