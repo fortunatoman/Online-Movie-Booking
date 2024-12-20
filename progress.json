@@ -2183,6 +2183,10 @@
     {
       "date": "2024-12-20T16:12:00",
       "message": "feat: add flash sale with time-limited discounts"
+    },
+    {
+      "date": "2024-12-20T16:12:00",
+      "message": "feat: implement buy-X-get-Y promotion rules"
     }
   ],
   "last_commit_date": "2024-12-20T16:12:00"
