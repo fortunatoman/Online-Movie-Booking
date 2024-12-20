@@ -2199,6 +2199,10 @@
     {
       "date": "2024-12-20T16:12:00",
       "message": "feat: add stock reservation on order placement"
+    },
+    {
+      "date": "2024-12-20T16:12:00",
+      "message": "feat: implement stock release on order cancellation"
     }
   ],
   "last_commit_date": "2024-12-20T16:12:00"
