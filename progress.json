@@ -2171,6 +2171,10 @@
     {
       "date": "2024-12-20T16:12:00",
       "message": "feat: implement percentage and flat discount types"
+    },
+    {
+      "date": "2024-12-20T16:12:00",
+      "message": "feat: add minimum order amount for coupon eligibility"
     }
   ],
   "last_commit_date": "2024-12-20T16:12:00"
