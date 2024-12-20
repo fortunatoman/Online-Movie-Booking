@@ -2191,6 +2191,10 @@
     {
       "date": "2024-12-20T16:12:00",
       "message": "feat: add admin coupon management interface"
+    },
+    {
+      "date": "2024-12-20T16:12:00",
+      "message": "feat: implement stock level management"
     }
   ],
   "last_commit_date": "2024-12-20T16:12:00"
