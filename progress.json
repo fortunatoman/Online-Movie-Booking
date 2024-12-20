@@ -2179,6 +2179,10 @@
     {
       "date": "2024-12-20T16:12:00",
       "message": "feat: implement coupon usage tracking per user"
+    },
+    {
+      "date": "2024-12-20T16:12:00",
+      "message": "feat: add flash sale with time-limited discounts"
     }
   ],
   "last_commit_date": "2024-12-20T16:12:00"
