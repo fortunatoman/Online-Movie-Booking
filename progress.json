@@ -2135,7 +2135,11 @@
     {
       "date": "2024-12-19T12:16:00",
       "message": "docs: write performance optimization guide"
+    },
+    {
+      "date": "2024-12-20T16:12:00",
+      "message": "docs: add troubleshooting section to README"
     }
   ],
-  "last_commit_date": "2024-12-19T12:16:00"
+  "last_commit_date": "2024-12-20T16:12:00"
 }
