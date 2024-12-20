@@ -2203,6 +2203,10 @@
     {
       "date": "2024-12-20T16:12:00",
       "message": "feat: implement stock release on order cancellation"
+    },
+    {
+      "date": "2024-12-20T16:12:00",
+      "message": "feat: add low-stock alert threshold configuration"
     }
   ],
   "last_commit_date": "2024-12-20T16:12:00"
