@@ -2219,6 +2219,10 @@
     {
       "date": "2024-12-20T16:12:00",
       "message": "feat: build stock management dashboard"
+    },
+    {
+      "date": "2024-12-20T16:12:00",
+      "message": "feat: implement shipping rate calculation"
     }
   ],
   "last_commit_date": "2024-12-20T16:12:00"
