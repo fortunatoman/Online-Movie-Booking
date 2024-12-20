@@ -2131,6 +2131,10 @@
     {
       "date": "2024-12-19T12:16:00",
       "message": "docs: add testing guide with examples"
+    },
+    {
+      "date": "2024-12-19T12:16:00",
+      "message": "docs: write performance optimization guide"
     }
   ],
   "last_commit_date": "2024-12-19T12:16:00"
