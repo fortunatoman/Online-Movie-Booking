@@ -2143,6 +2143,10 @@
     {
       "date": "2024-12-20T16:12:00",
       "message": "docs: document WebSocket event contracts"
+    },
+    {
+      "date": "2024-12-20T16:12:00",
+      "message": "docs: write style guide for frontend components"
     }
   ],
   "last_commit_date": "2024-12-20T16:12:00"
