@@ -2187,6 +2187,10 @@
     {
       "date": "2024-12-20T16:12:00",
       "message": "feat: implement buy-X-get-Y promotion rules"
+    },
+    {
+      "date": "2024-12-20T16:12:00",
+      "message": "feat: add admin coupon management interface"
     }
   ],
   "last_commit_date": "2024-12-20T16:12:00"
