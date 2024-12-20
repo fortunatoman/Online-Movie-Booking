@@ -2155,6 +2155,10 @@
     {
       "date": "2024-12-20T16:12:00",
       "message": "docs: document backup and disaster recovery procedures"
+    },
+    {
+      "date": "2024-12-20T16:12:00",
+      "message": "docs: update CHANGELOG for v1.0.0 release"
     }
   ],
   "last_commit_date": "2024-12-20T16:12:00"
