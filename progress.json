@@ -2223,6 +2223,10 @@
     {
       "date": "2024-12-20T16:12:00",
       "message": "feat: implement shipping rate calculation"
+    },
+    {
+      "date": "2024-12-20T16:12:00",
+      "message": "feat: add shipping provider integration (EasyPost)"
     }
   ],
   "last_commit_date": "2024-12-20T16:12:00"
