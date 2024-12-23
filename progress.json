@@ -2323,6 +2323,10 @@
     {
       "date": "2024-12-23T15:19:00",
       "message": "feat: set up Apollo Server with schema-first approach"
+    },
+    {
+      "date": "2024-12-23T15:19:00",
+      "message": "feat: implement product queries with DataLoader"
     }
   ],
   "last_commit_date": "2024-12-23T15:19:00"
