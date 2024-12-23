@@ -2259,6 +2259,10 @@
     {
       "date": "2024-12-23T15:19:00",
       "message": "feat: add inventory valuation report"
+    },
+    {
+      "date": "2024-12-23T15:19:00",
+      "message": "feat: implement daily/weekly/monthly sales summary"
     }
   ],
   "last_commit_date": "2024-12-23T15:19:00"
