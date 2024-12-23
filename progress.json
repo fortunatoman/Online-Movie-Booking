@@ -2279,6 +2279,10 @@
     {
       "date": "2024-12-23T15:19:00",
       "message": "feat: add tenant identification from subdomain"
+    },
+    {
+      "date": "2024-12-23T15:19:00",
+      "message": "feat: implement tenant-scoped middleware"
     }
   ],
   "last_commit_date": "2024-12-23T15:19:00"
