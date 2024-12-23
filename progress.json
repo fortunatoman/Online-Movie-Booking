@@ -2287,6 +2287,10 @@
     {
       "date": "2024-12-23T15:19:00",
       "message": "feat: add tenant settings and branding customization"
+    },
+    {
+      "date": "2024-12-23T15:19:00",
+      "message": "feat: implement tenant provisioning API"
     }
   ],
   "last_commit_date": "2024-12-23T15:19:00"
