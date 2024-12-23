@@ -2311,6 +2311,10 @@
     {
       "date": "2024-12-23T15:19:00",
       "message": "feat: implement event-driven architecture with RabbitMQ"
+    },
+    {
+      "date": "2024-12-23T15:19:00",
+      "message": "feat: add dead letter queue for failed messages"
     }
   ],
   "last_commit_date": "2024-12-23T15:19:00"
