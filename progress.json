@@ -2267,6 +2267,10 @@
     {
       "date": "2024-12-23T15:19:00",
       "message": "feat: add report export to PDF and Excel"
+    },
+    {
+      "date": "2024-12-23T15:19:00",
+      "message": "feat: implement scheduled report delivery via email"
     }
   ],
   "last_commit_date": "2024-12-23T15:19:00"
