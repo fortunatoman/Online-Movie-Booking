@@ -2247,6 +2247,10 @@
     {
       "date": "2024-12-20T16:12:00",
       "message": "feat: implement sales report generation"
+    },
+    {
+      "date": "2024-12-20T16:12:00",
+      "message": "feat: add revenue by product category report"
     }
   ],
   "last_commit_date": "2024-12-20T16:12:00"
