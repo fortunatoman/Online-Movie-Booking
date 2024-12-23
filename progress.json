@@ -2291,6 +2291,10 @@
     {
       "date": "2024-12-23T15:19:00",
       "message": "feat: implement tenant provisioning API"
+    },
+    {
+      "date": "2024-12-23T15:19:00",
+      "message": "feat: set up API gateway with Kong"
     }
   ],
   "last_commit_date": "2024-12-23T15:19:00"
