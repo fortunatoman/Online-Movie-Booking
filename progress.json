@@ -2335,6 +2335,10 @@
     {
       "date": "2024-12-23T15:19:00",
       "message": "feat: implement order subscriptions with GraphQL"
+    },
+    {
+      "date": "2024-12-23T15:19:00",
+      "message": "feat: add authentication directive for resolvers"
     }
   ],
   "last_commit_date": "2024-12-23T15:19:00"
