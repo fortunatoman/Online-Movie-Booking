@@ -2375,6 +2375,10 @@
     {
       "date": "2025-01-12T13:51:00",
       "message": "chore: release v0.7.0 - performance improvements and bug fixes"
+    },
+    {
+      "date": "2025-01-12T13:51:00",
+      "message": "chore: release v0.8.0 - add i18n and accessibility improvements"
     }
   ],
   "last_commit_date": "2025-01-12T13:51:00"
