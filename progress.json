@@ -2355,6 +2355,10 @@
     {
       "date": "2025-01-12T13:51:00",
       "message": "chore: release v0.2.0 - add cart and wishlist features"
+    },
+    {
+      "date": "2025-01-12T13:51:00",
+      "message": "chore: release v0.3.0 - add order management"
     }
   ],
   "last_commit_date": "2025-01-12T13:51:00"
