@@ -2379,6 +2379,10 @@
     {
       "date": "2025-01-12T13:51:00",
       "message": "chore: release v0.8.0 - add i18n and accessibility improvements"
+    },
+    {
+      "date": "2025-01-12T13:51:00",
+      "message": "chore: release v0.9.0 - beta release with full feature set"
     }
   ],
   "last_commit_date": "2025-01-12T13:51:00"

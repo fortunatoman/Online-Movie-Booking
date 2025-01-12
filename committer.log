@@ -2385,3 +2385,7 @@
 2026-02-23 04:28:14,022 - INFO - [OK] Commit created: chore: release v0.7.0 - performance improvements and bug fixes
 2026-02-23 04:28:16,106 - INFO - Pushed to GitHub: master
 2026-02-23 04:28:17,109 - INFO - Modified 3 files
+2026-02-23 04:28:18,007 - INFO - Created commit: chore: release v0.8.0 - add i18n and accessibility...
+2026-02-23 04:28:18,010 - INFO - [OK] Commit created: chore: release v0.8.0 - add i18n and accessibility improvements
+2026-02-23 04:28:20,076 - INFO - Pushed to GitHub: master
+2026-02-23 04:28:21,079 - INFO - Modified 3 files
