@@ -2367,6 +2367,10 @@
     {
       "date": "2025-01-12T13:51:00",
       "message": "chore: release v0.5.0 - add real-time notifications"
+    },
+    {
+      "date": "2025-01-12T13:51:00",
+      "message": "chore: release v0.6.0 - add admin dashboard"
     }
   ],
   "last_commit_date": "2025-01-12T13:51:00"
