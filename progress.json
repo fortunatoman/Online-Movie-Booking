@@ -2387,6 +2387,10 @@
     {
       "date": "2025-01-12T13:51:00",
       "message": "chore: release v1.0.0 - production-ready stable release"
+    },
+    {
+      "date": "2025-01-12T13:51:00",
+      "message": "chore: release v1.1.0 - add multi-tenancy support"
     }
   ],
   "last_commit_date": "2025-01-12T13:51:00"
