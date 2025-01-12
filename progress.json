@@ -2371,6 +2371,10 @@
     {
       "date": "2025-01-12T13:51:00",
       "message": "chore: release v0.6.0 - add admin dashboard"
+    },
+    {
+      "date": "2025-01-12T13:51:00",
+      "message": "chore: release v0.7.0 - performance improvements and bug fixes"
     }
   ],
   "last_commit_date": "2025-01-12T13:51:00"
