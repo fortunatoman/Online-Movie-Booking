@@ -2359,6 +2359,10 @@
     {
       "date": "2025-01-12T13:51:00",
       "message": "chore: release v0.3.0 - add order management"
+    },
+    {
+      "date": "2025-01-12T13:51:00",
+      "message": "chore: release v0.4.0 - integrate Stripe payments"
     }
   ],
   "last_commit_date": "2025-01-12T13:51:00"
