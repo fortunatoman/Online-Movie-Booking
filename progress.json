@@ -2391,6 +2391,10 @@
     {
       "date": "2025-01-12T13:51:00",
       "message": "chore: release v1.1.0 - add multi-tenancy support"
+    },
+    {
+      "date": "2025-01-12T13:51:00",
+      "message": "chore: release v1.2.0 - GraphQL API layer"
     }
   ],
   "last_commit_date": "2025-01-12T13:51:00"
