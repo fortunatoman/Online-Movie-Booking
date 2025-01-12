@@ -2347,6 +2347,10 @@
     {
       "date": "2025-01-12T13:51:00",
       "message": "feat: implement query depth limiting and complexity analysis"
+    },
+    {
+      "date": "2025-01-12T13:51:00",
+      "message": "chore: bump version to 0.1.0-alpha"
     }
   ],
   "last_commit_date": "2025-01-12T13:51:00"
