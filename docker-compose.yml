@@ -1,0 +1,35 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:80"
+    volumes:
+      - .:/var/www/html
+    environment:
+      # Database connection for PHP code
+      DB_HOST: ${DB_HOST:-db}
+      DB_NAME: ${DB_NAME:-moviebook}
+      DB_USER: ${DB_USER:-moviebook_user}
+      DB_PASSWORD: ${DB_PASSWORD:-moviebook_password}
+      DB_CHARSET: ${DB_CHARSET:-utf8mb4}
+    depends_on:
+      - db
+
+  db:
+    image: mysql:8.0
+    ports:
+      - "3307:3306"
+    environment:
+      MYSQL_DATABASE: ${DB_NAME:-moviebook}
+      MYSQL_USER: ${DB_USER:-moviebook_user}
+      MYSQL_PASSWORD: ${DB_PASSWORD:-moviebook_password}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-moviebook_root_password}
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./moviebook.sql:/docker-entrypoint-initdb.d/moviebook.sql:ro
+
+volumes:
+  db_data:
+

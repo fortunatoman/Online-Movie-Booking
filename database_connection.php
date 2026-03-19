@@ -1,7 +1,2 @@
-<?php 
-
-//database_connection.php
-
-$connect = new PDO("mysql:host=localhost;dbname=moviebook", "root", "");
-
-?>
+<?php
+require_once __DIR__ . '/app/db/database_connection.php';
