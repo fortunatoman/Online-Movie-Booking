@@ -1,4 +1,4 @@
-# online-movie-booking
+# Online-Movie-Booking
 
 Movie Ticket Booking System (Core PHP + MySQL + Bootstrap)
 
