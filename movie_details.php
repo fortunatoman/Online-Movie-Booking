@@ -2,7 +2,7 @@
 session_start();
 
         include_once 'Database.php';
-        $id = $_GET['pass'];
+        $id = (int)$_GET['pass'];
         $result = mysqli_query($conn,"SELECT * FROM add_movie WHERE id = '".$id."'");
         $row = mysqli_fetch_array($result);
         ?>
@@ -41,7 +41,7 @@ include("header.php");
   <div class="container">
 <?php
         include_once 'Database.php';
-        $id = $_GET['pass'];
+        $id = (int)$_GET['pass'];
         $result = mysqli_query($conn,"SELECT * FROM add_movie WHERE id = '".$id."'");
         
         
